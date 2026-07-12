@@ -1,0 +1,559 @@
+---
+title: "MSIN0094 First Assignment Answer Sheet"
+colorlinks: true
+code-line-numbers: true
+format:
+  docx: 
+    number-sections: true
+    toc: false
+    number-depth: 2
+    fontsize: 10pt
+    linestretch: 1.5
+knitr:
+  opts_chunk:
+    echo: true
+    warning: true
+    message: true
+    error: true
+editor_options: 
+  chunk_output_type: inline
+---
+
+Candidate Number: TBJY6
+
+Self-reported word count: 1379 words
+
+# Market Analysis
+
+1.  \(1\) Conduct a situation analysis for Tom's new bubble tea shop. Discuss what each C is about in general terms, then further discuss each C in the context of bubble tea business.
+
+a\) **Company:**
+
+Bubble tea store aiming to introduce modern, premium and sustainable beverage in Canary Wharf
+
+Aims to create a community-driven bubble tea brand 
+
+Ability to adapt quickly to customer trends through feedback and engagement 
+
+Sustainable and Eco-friendly
+
+b\) **Customer:**
+
+University students, interns and professionals aged 18-35 in Canary Wharf in nearby Universities like UCL, KCL & LSE
+
+c\) **Competitors:**
+
+Direct competitor: running bubble tea brands Gong Cha
+
+Indirect competitor: Coffee shops like Pret A Manger, Starbucks, Costa
+
+d\) **Collaborator:**
+
+Suppliers- tea and tapioca suppliers 
+
+Delivery partners- Deliveroo, Just Eat, Uber Eats 
+
+Universities and student societies for promotions and branding of the store in upcoming career fairs
+
+Digital collaborators or social media contend creators specifically food food bloggers
+
+e\) **Context:**
+
+**Economic**- 
+
+Rising inflation 
+
+Rise in coffee prices could increase sales in the bubble tea store
+
+**Social**- 
+
+Increase in popularity of this Asian beverage and lifestyle trend through social media
+
+**Technological**- 
+
+Increase in the number of people ordering food online
+
+Increase in customer satisfaction through Loyalty system
+
+**Environmental**- 
+
+Government demanding the usage of sustainable goods
+
+**Legal**- 
+
+Comply with the food safety rules in UK
+
+Leese agreement of the store should be long term without any errors
+
+1.  \(2\) What would be the next steps in the marketing planning process?
+
+**Next Steps in Marketing Process:**
+
+After conducting the situation analysis, the next step is to develop a data-driven marketing plan using STP( Segmentation, Targeting and Positioning) following with strategic Marketing Mix (4Ps).
+
+Tom should commence by segmenting the market through customer data analysis- grouping the customers by age, occupation, lifestyle and frequency of beverage consumption to understand and prepare strategies for different segments accordingly. Targeting should focus on students and young professionals, as the store would generate large amount of sales through this segment by providing trendy beverages. It would be optimal to position as ‘sustainable and social pot for bubble tea consumers’.
+
+**Designing the marketing mix:**
+
+**Product:**
+
+Offering personalized tea options,
+
+Low-sugar options 
+
+Sustainable packaging
+
+**Price:**
+
+Using competitive prizing with frequent offers & discounts for students
+
+**Place:**
+
+Outside the Jubilee line station would be a great pick, as its always crowded
+
+Another option could be outside football stadium or concerts
+
+Having online ordering facilities is essential
+
+**Promotion:**
+
+Use social media contend creator & food blogger to market about the product 
+
+Student events like induction week and career fairs could also be great option
+
+2.  Use R code blocks to compute the customer acquisition costs for the three customer acquisition methods.
+
+```{r}
+## complete the code below
+##includes 0.5 production cost and 0.1 labor cost
+cost_each_offer_blanket <- 0.5 +0.1
+response_rate_blanket <- 0.02
+
+CAC_blanket <- cost_each_offer_blanket/response_rate_blanket
+CAC_blanket
+
+```
+
+```{r}
+## complete the code below
+##reading carefully it is essential to note the actual response rate 
+##cost includes agency cost that is 0.6 and delivery cost that is 0.1
+#menu cost to be included
+cost_each_offer_targeted <- 0.6+0.1+0.5
+response_rate_targeted <- 0.05 
+  
+CAC_targeted <- cost_each_offer_targeted/response_rate_targeted
+CAC_targeted
+```
+
+```{r}
+## complete the code below
+##total search on web 100,000 out of which 0.5% see ads ie 500
+##20% of 500 click ie 100*0.5 per click = 50
+##25% of 100 will purchase ie 25 
+cost_per_click <-50
+response_rate_SEM <- 25
+
+CAC_SEM <- cost_per_click/response_rate_SEM
+CAC_SEM
+```
+
+```{r}
+# do not temper the below line of code; this is to print out your answer for TAs to check
+
+print(paste0("Customer Acquisition Costs for blanket mailing is £", CAC_blanket))
+
+print(paste0("Customer Acquisition Costs for targeted mailing is £",CAC_targeted) ) 
+
+print(paste0("Customer Acquisition Costs for SEM is £", CAC_SEM))
+
+```
+
+3.  Discuss the pros and cons of each of the three acquisition methods.
+
+Pros and Cons of Each Acquisition Method:
+
+**Non-Targeted (Blanket) Marketing:**
+
+Pros:\
+Low upfront cost per contact, suitable for new start-up companies 
+
+Simple to execute - no need for complex customer database
+
+Effective for testing broad appeal during initial stages
+
+Cons:
+
+Extremely low response rate (\~2%), leading to high inefficiency 
+
+Poor audience relevance - does not target a lot of potential customers
+
+Difficult to track effectiveness
+
+**Targeted Mailing Method:**
+
+Pros:
+
+Higher response rate due to relevance through Agency 
+
+Allows data-driven segmentation for customization
+
+Helps in building strong relationship with the customers through targeted communication
+
+Cons:
+
+High acquisition cost per customer £24
+
+Requires reliable data lists
+
+**Search Engine Marketing (SEM):**
+
+Pros:
+
+Most cost-effective with lowest CAC = £2
+
+Highly measurable and scalable using data analytics tools like Google Analytics
+
+Allows A/B testing 
+
+Cons:
+
+Competitive bidding for keywords can increase the CPC rate
+
+Requires experts to operate SEO
+
+Performance might decline once campaign stops
+
+4.  Discuss which acquisition method Tom should choose under what circumstances and explain why.
+
+Choosing the acquisition method would depend on the stage of business growth, capital the company would budget for this marketing strategy and the target audience to capture.
+
+For the new bubble tea store, Search Engine Marketing (SEM) is the most suitable option initially. It has the lowest CAC that is £2 per customer and targets customers like students or professionals in Canary Wharf searching to grab some refreshments between lectures. SEM also allows Tom to track and optimize strategies using real-time analytics.
+
+As the business gains recognition through social media marketing, targeting mailing can be used in addition with SEM for customer retention. By sending promotions to loyal or repeat customers, enhancing engagement and increasing lifetime value. Understanding that CAC for targeted mailing is significantly higher (£24), targeted campaigns would yield stronger brand loyalty and repetitive purchase would eventually justify the investment. Later, loyalty membership would also help in customer satisfaction. 
+
+Contrary, non-targeted(blanket) marketing with a CAC of £30, is the least efficient and should be reversed for special occasions, such as launch of a new store or local festivals. While it can build visibility, the response rate is very low making it unsustainable for ongoing campaigns. 
+
+To conclude, Tom should utilize SEM as the primary acquisition channel,offering the best balance between cost and conversion efficiency. Targeted mailing can complement as well, for retention and re-engaging the customers.On the other hand, non-targeted mailing distribution remains a limited tool for brand awareness. Executing this hybrid strategy would not just help Tom achieve short-term growth and visibility but also long-term customer loyalty.
+
+# A Marketing Survey to Estimate Customer Metrics
+
+5.  Based on the case description, discuss any flaw(s) in the survey design and how would you improve the survey design
+
+The survey consists of several sampling and design flaws specifically limiting its reliability. Firstly, it only records customer views out of one bubble tea store (Heytea) in Canary Wharf, creating location and time bias, excluding the individuals who purchase bubble tea elsewhere. This could over-represent working professionals in canary wharf and under-represent students.
+
+Secondly, questions were subjective which creates self-reporting bias. For example, ‘Would you consider yourself a bubble tea enthusiast (foodie) ?’ is subjective where customers could overstate. 
+
+Moreover, the survey doesn’t collect demographic data that is age, income, & occupation, which are crucial for understanding customer segmentation and purchasing power. Lastly, there could be inaccuracy in recording the retention rate question asking the respondents to estimate their likeness of future purchase. 
+
+To improve the survey design, Tom should:
+
+-   Conduct surveys at multiple locations and different times.
+
+-   Record demographic and behavioral questions.
+
+-   Use actual purchase data or loyalty records, wherever possible.
+
+-   Randomize data collection of the sample, reducing bias.
+
+6.  Load the survey_data.csv file into R. Report the summary statistics for each of the two customer segments (foodie vs non-foodie). Comment on any noteworthy observations you feel relevant for Tom.
+
+It was observed that one of the segment (foodies) purchase more frequently and spends slightly higher in each purchase compared to non foodie group of customers at the store. Secondly, the retention rate among foodies is higher indicating customer loyalty. The observed increase in the retention rate in foodies could be use to create separate marketing campaigns. After going through the data, it is crucial to target foodie or the frequent customers tailoring promotions or loyalty schemes which would have a higher CLV.
+
+```{r}
+# load the data. 
+survey_data <- read.csv("survey_data.csv")
+```
+
+```{r}
+# report the summary statistics
+#reports entire summary consisting of all descriptive analysis factors based on specific user requirements
+pacman::p_load(dplyr, modelsummary)
+
+
+#viewing the distributed recording of key metrics by group 
+#records min. max. mean mean 1st and 3rd quart. for specific group
+#group the data into foodie and non-foodie category 
+
+survey_data_foodie <- survey_data %>%
+  filter(foodie == 1)
+
+survey_data_nonfoodie <- survey_data%>%
+  filter(foodie ==0)
+summary(survey_data_foodie)
+summary(survey_data_nonfoodie)
+
+#foodies purchases more frequently and spends slightly higher
+#retention rate among foodies is higher indicating customer loyalty
+#understanding the data, its important to target foodies tailoring promotions or loyalty programs which would have a higher CLV
+
+```
+
+7.  Compute the average spending, average shopping frequency, and average retention rate for both foodie and non-foodie customer segments.
+
+```{r}
+# Compute and report the required statistics
+#avg spending by a non foodie
+avg_spending_nonfoodie <- survey_data %>%
+  filter(foodie == 0) %>%
+  summarise(avg = mean(average_spend, na.rm = TRUE)) %>%
+  pull(avg)
+avg_spending_nonfoodie  
+
+#avg frequency of purchase by a non foodie
+avg_frequency_nonfoodie <- survey_data %>%
+  filter(foodie == 0) %>%
+  summarise(avg = mean(purchase_frequency, na.rm = TRUE)) %>%
+  pull(avg)
+avg_frequency_nonfoodie 
+
+#avg retention rate of a foodie
+avg_retention_rate_nonfoodie <- survey_data %>%
+  filter(foodie == 0) %>%
+  summarise(avg = mean(retention_rate, na.rm = TRUE)) %>%
+  pull(avg)
+avg_retention_rate_nonfoodie
+```
+
+```{r}
+#avg spending of a regular customer or a foodie 
+# foodie==1 means the data is about foodies specifically 
+avg_spending_foodie <- survey_data %>%
+  filter(foodie == 1) %>%
+  summarise(avg = mean(average_spend, na.rm = TRUE)) %>%
+  pull(avg)
+avg_spending_foodie
+
+#avg frequency of a foodie, showcasing how often they buy 
+avg_frequency_foodie <- survey_data %>%
+  filter(foodie == 1) %>%
+  summarise(avg = mean(purchase_frequency, na.rm = TRUE)) %>%
+  pull(avg)
+avg_frequency_foodie
+
+#avg retention rate of a foodie
+avg_retention_rate_foodie <- survey_data %>%
+  filter(foodie == 1) %>%
+  summarise(avg = mean(retention_rate, na.rm = TRUE)) %>%
+  pull(avg)
+avg_retention_rate_foodie
+```
+
+```{r}
+# This code block is for printing the results, pls do not modify
+print("Metrics for foodie segment:")
+print(paste("The average spending is £", avg_spending_foodie))
+print(paste("The average frequency is", avg_frequency_foodie))
+print(paste("The average retention rate is", avg_retention_rate_foodie))
+
+print("Metrics for non-foodie segment:")
+print(paste("The average spending is £", avg_spending_nonfoodie))
+print(paste("The average frequency is", avg_frequency_nonfoodie))
+print(paste("The average retention rate is", avg_retention_rate_nonfoodie))
+```
+
+# Customer Break-Even and Lifetime Value
+
+8.  Use R programming to compute the CLV for foodie customers**.** Discuss whether or not foodie customers are profitable to acquire.
+
+```{r}
+
+# Given data from case study
+#stating the constants
+COGS <- 0.45
+N <- 24
+k_annual <- 0.10
+k <- k_annual/12
+c <- 0
+
+r <- avg_retention_rate_foodie
+#calculating monthly revenue
+monthly_revenue_foodie <- avg_spending_foodie*avg_frequency_foodie
+
+##profit after COGS
+M_foodie <- monthly_revenue_foodie*(1 - COGS )
+#net monthly profit
+g_foodie <- M_foodie - c
+#iterating g for 24 months using rep(g,24)
+g_seq_foodie <- rep(g_foodie,N)
+
+#applying retention rate for each month; N=24; to new variable 
+month_retention <- 1:N
+# retention starts from r^(t-1) so month 1 has r^0 = 1
+g_seq_after_retention_foodie <- g_seq_foodie * (r^(month_retention - 1))
+
+# Combining both effects ie discount and retention
+#applying discount factor to the monthly discount rate 
+# discounting starts from month 1 (end-of-period assumption)
+discount_factor_foodie <- 1/((1+k)^month_retention)
+g_seq_after_retention_discount_foodie <- g_seq_after_retention_foodie * discount_factor_foodie
+
+# calculating Sum across 24 months 
+CLV_foodie <- sum(g_seq_after_retention_discount_foodie) - CAC_SEM
+CLV_foodie
+```
+
+```{r}
+# This code block is for printing the results, pls do not modify
+print(paste0("The g_seq is ", g_seq_foodie[1:5]))
+
+print(paste0("The g_seq_after_retention_discount is ", g_seq_after_retention_discount_foodie[1:5]))
+
+print(paste0("The CLV for foodie customers is £", CLV_foodie))
+
+```
+
+9.  Use R programming to compute the CLV for non-foodie customers; use comments #... to explain your steps. Discuss whether non-foodie customers are profitable to acquire.
+
+```{r}
+#stating the constants
+COGS <- 0.45
+N <- 24
+k_annual <- 0.10
+k <- k_annual/12
+c <- 0
+
+r <- avg_retention_rate_nonfoodie
+#calculating monthly revenue = 4.5*5.2
+monthly_revenue_nonfoodie <- avg_spending_nonfoodie*avg_frequency_nonfoodie
+
+##profit after COGS
+M_nonfoodie <- monthly_revenue_nonfoodie*(1 - COGS )
+#net monthly profit
+g_nonfoodie <- M_nonfoodie - c
+#iterating g for 24 months using rep(g,24)
+g_seq_nonfoodie <- rep(g_nonfoodie,N)
+
+#applying retention rate for each month; N=24; to new variable 
+month_retention <- 1:N
+# retention starts from r^(t-1) so month 1 has r^0 = 1
+g_seq_after_retention_nonfoodie <- g_seq_nonfoodie * (r^(month_retention - 1))
+
+#applying discount factor to the amount using k =k_annual/12
+# discounting starts from month 1 (end-of-period assumption)
+discount_factor_nonfoodie <- 1/((1+k)^month_retention)
+g_seq_after_retention_discount_nonfoodie <- g_seq_after_retention_nonfoodie * discount_factor_nonfoodie
+
+#sum of all 24 months to calculate the CLV  
+CLV_nonfoodie <- sum(g_seq_after_retention_discount_nonfoodie) - CAC_SEM
+CLV_nonfoodie
+
+```
+
+```{r}
+# This code block is for printing the results, pls do not modify
+print(paste0("The g_seq is ", g_seq_nonfoodie[1:5]))
+
+
+print(paste0("The g_seq_after_retention_discount is ", g_seq_after_retention_discount_nonfoodie[1:5]))
+
+print(paste0("The CLV for non-foodie customers is £", CLV_nonfoodie))
+```
+
+# A Loyalty Program for Tom's Bubble Tea Shop
+
+10. Should Tom go ahead with the loyalty program for the bubble tea business? Explain your codes and calculations in detail.
+
+Recommendation to Tom: He must go ahead with the loyalty program because the increase in the retention rate leads to increase in CLV substantially and long-term profitability. The cost of free drink is offset by keeping customer for longer duration, increasing the total lifetime revenue per customer.
+
+```{r}
+# show your calculations below; 
+# feel free to create your own variables for the calculation
+
+
+# Comparing the Customer Lifetime Value (CLV) of Foodies and Non-Foodies 
+# before and after introducing a loyalty program (free drink after every 4 purchases)
+
+
+# Defining constants and base values from given case study description
+# Monthly discount rate (10% annual rate divided by 12),N is no of months 24
+COGS <- 0.45        
+N <- 24           
+k <- 0.10 / 12 
+CLV_foodie <- 162.651845508189
+CLV_nonfoodie <- 26.9441027857759
+discount_factor_loyalty <- 1/((1+k)^month_retention)
+# using pre-loyalty CLV therefore wont re-calculate those CLVs
+# listing the key variables 
+avg_spending_foodie_ <- 5.974093264487       
+avg_frequency_foodie <- 8.05699481865285      
+r_foodie_old <- 0.85                   
+r_foodie_new <- 0.90                   
+
+avg_spending_nonfoodie <- 3.99348534201954     
+avg_frequency_nonfoodie <- 4.02117263843648    
+r_nonfoodie_old <- 0.70                
+r_nonfoodie_new <- 0.75                
+
+
+# Foodie AFTER loyalty
+# monthly cost depending on the frequency
+cost_loyalty_foodie <- 4*(avg_frequency_foodie/4)*COGS
+
+# retention rate for foodie after loyalty program, g=M-c  
+r_foodie_new <- 0.90
+g_loyalty_foodie <- M_foodie - cost_loyalty_foodie
+#iterating g for 24 months
+g_seq_loyalty_foodie <- r_foodie_new^(seq(1,N)-1)
+g_seq_after_retention_loyalty_foodie <- g_loyalty_foodie*g_seq_loyalty_foodie
+
+# sum of all cash flows per month (24)
+g_seq_after_dis_loyalty_foodie <- g_seq_after_retention_loyalty_foodie*discount_factor_loyalty
+
+# CAC also TO be subtracted 
+CLV_Loyalty_foodie <- sum(g_seq_after_dis_loyalty_foodie) - CAC_SEM
+
+
+
+# Non-Foodie AFTER loyalty
+#similar to above, using different variable names for better understanding and preventing mistakes in using variables
+
+#monthly cost 
+cost_loyalty_non_foodie <- 4*(avg_frequency_nonfoodie/4)*COGS
+
+# retention rate for non foodie customer after loyalty 
+r_nonfoodie_new <- 0.75
+g_loyalty_non <- M_nonfoodie - cost_loyalty_non_foodie
+g_seq_loyalty_non <- r_nonfoodie_new^(seq(1,N)-1)
+g_seq_after_retention_loyalty_non <- g_loyalty_non*g_seq_loyalty_non
+
+g_seq_after_disc_loyalty_non <- g_seq_after_retention_loyalty_non*discount_factor_loyalty
+
+CLV_Loyalty_nonfoodie <- sum(g_seq_after_disc_loyalty_non) - CAC_SEM
+
+# Results
+cat("Customer Lifetime Value (CLV) Results\n")
+cat("Foodie Segment:\n")
+cat("  CLV BEFORE Loyalty: £", CLV_foodie, "\n")
+cat("  CLV AFTER Loyalty:  £", CLV_Loyalty_foodie,  "\n")
+cat("  Change in CLV:      £", round(CLV_Loyalty_foodie - CLV_foodie, 5), "\n\n")
+
+cat("Non-Foodie Segment:\n")
+cat("  CLV BEFORE Loyalty: £", CLV_nonfoodie, "\n")
+cat("  CLV AFTER Loyalty:  £", CLV_Loyalty_nonfoodie, "\n")
+cat("  Change in CLV:      £", round(CLV_Loyalty_nonfoodie - CLV_nonfoodie, 5), "\n")
+
+# Rough Interpretation
+# The CLV for foodie customer has increased significantly after introducing the loyalty program.
+# This indicates that the increased retention rate more than compensates for the cost of free drinks.
+# Tom should therefore proceed with implementing the loyalty program and target foodie segment more as they contribute way more compared to non foodie customers.
+```
+The loyalty program significantly increases the Customer Lifetime Value (CLV) of the foodie segment by over £32, indicating that the higher retention rate (from 80% to 90%) and consistent purchase frequency more than compensate for the cost of free drinks. Although CLV slightly decreases for non-foodies, the foodie segment likely represents the more valuable and loyal customer group that contributes a larger portion of total revenue.
+
+Therefore, the program is financially justified and should be launched—especially targeting foodies—since the overall profitability increases through improved retention and lifetime value among high-value customers.
+
+
+
+11. Discuss how Tom can use CLV as a customer relationship management tool to guide his future marketing decisions
+
+We will use Customer Life Cycle Framework and talk about each step.
+
+In the **Acquisition** phase, Tom’s focus must be towards attracting new customers efficiently, specifically those likely to become loyal customers for the long-term. By analyzing Customer Lifetime Value, an estimation can be made about the maximum cost per acquisition he can afford through SEM. For example, the average CLV of a foodie is £192 compared to that of a non-foodie is £27 (staying as it is), one should allocate the budget towards targeting foodies. CLV helps Tom prevent overspending on customers who may not yield sufficient long-term profit.
+
+In the **Development stage** after acquiring the customers, Tom needs to create insights using CLV. Insights that would help Tom create increase in customer value by introducing premium drinks or seasonal flavors by understanding customer demands and also showing scarcity to keep them hooked, and ultimately increasing the average spend per visit. Tom could also identify high potential customers and encourage these individuals to purchase more premium products through personalized offers.
+
+Lastly, **retention** is the most critical stage to maximize CLV. The ongoing offer of a free drink after every 4 drinks is already an example for the same. Tom could implement digital loyalty tracking wherein an application would allow the store to track each individuals’ spending and would allot points based on it. Tom could also start a birthday discount wherein there would be some limited offers to the customer during the birthday month of the individuals if at all they spend above the threshold. To understand customer loyalty and increase retention, Tom could also start with satisfaction surveys helping the store understand the customer and potentially reducing the customer churn. One could also use CLV for forecasting revenue generated and profitability or help Tom suggest pricing and promotions of new outlet or seasonal flavor in the store working as a Customer Retention Management system automating retention campaigns and optimize resource allocation.
+
+12. What name would you give to the bubble tea shop ;-)
+
+Bombay Boba
