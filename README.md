@@ -1,78 +1,75 @@
-# Customer Analytics & Targeting Pipeline
-**R | dplyr | K-means | Decision Tree | Random Forest | RFM Analysis**
+# Customer Lifetime Value & Loyalty Programme Analysis
+**R | dplyr | CLV Modelling | CAC Comparison | Retention Analytics**
 
-An end-to-end customer analytics pipeline performing RFM segmentation, 
-unsupervised clustering, supervised response modelling, and ROI-optimised 
-targeted marketing across 5,000 customer records.
+Customer segmentation and lifetime value analysis for a bubble tea 
+retail business, computing CLV across foodie and non-foodie customer 
+segments, evaluating three customer acquisition methods by CAC, and 
+modelling the financial impact of a loyalty programme on long-term 
+profitability.
 
 
 ## Overview
 
-This project builds a complete customer targeting framework for an 
-e-commerce business, moving from descriptive segmentation through to 
-predictive modelling and ROI measurement. The analysis compares three 
-targeting approaches — RFM quintile segmentation, K-means clustering, 
-and decision tree / random forest classification — evaluating each on 
-marketing ROI against a blanket mailing baseline.
+This project applies customer analytics fundamentals — customer 
+acquisition cost (CAC), customer lifetime value (CLV), and retention 
+modelling — to evaluate marketing strategy for a new retail business. 
+The analysis compares blanket, targeted, and SEM acquisition channels, 
+segments customers by foodie status using survey data, and models how 
+a loyalty programme affects CLV across both segments over a 24-month 
+horizon.
 
 
 ## Key Skills Demonstrated
 
-- **EDA & descriptive analytics** — summary statistics, correlation 
-  analysis, distribution profiling across RFM variables
-- **RFM segmentation** — 125-segment quintile framework using dplyr, 
-  with average response rate computed per segment
-- **K-means clustering** — elbow method for optimal k, scaled 
-  preprocessing, cluster profiling and response rate analysis
-- **Supervised learning** — decision tree (rpart) and random forest 
-  (ranger) trained on RFM predictors with probability = TRUE
-- **Model evaluation** — break-even response rate, ROI comparison 
-  across all four targeting strategies
-- **Statistical judgment** — interpreting correlation matrices, 
-  understanding bias-variance tradeoff, model selection rationale
-- **Business recommendations** — structured analytical conclusions 
-  translated into actionable targeting decisions
-
+- **Survey data analysis** — loading, filtering, and computing 
+  summary statistics for two customer segments using dplyr
+- **CAC calculation** — comparing blanket mailing, targeted mailing, 
+  and SEM acquisition methods on cost per acquired customer
+- **CLV modelling** — 24-month discounted CLV with monthly discount 
+  rate, retention decay, and COGS adjustment
+- **Segment comparison** — CLV before and after loyalty programme 
+  for foodie vs non-foodie segments
+- **Business recommendation** — structured financial justification 
+  for loyalty programme investment based on CLV delta
+- **Statistical critique** — identifying survey design flaws 
+  including location bias, self-reporting bias, and demographic gaps
 
 ## Methods & Tools
 
 | Task | Package / Method |
 |---|---|
-| Data wrangling | dplyr, tidyverse |
-| Summary statistics | modelsummary, datasummary_skim |
-| RFM segmentation | dplyr::ntile(), group_by(), mutate() |
-| K-means clustering | stats::kmeans(), factoextra::fviz_nbclust() |
-| Decision tree | rpart, rpart.plot |
-| Random forest | ranger (num.trees = 2000, probability = TRUE) |
-| Model summary | broom::tidy(), modelsummary |
-
+| Data loading & filtering | dplyr, readr |
+| Summary statistics | base R summary(), dplyr::summarise() |
+| CLV computation | Custom R functions with retention decay |
+| Segment comparison | dplyr::filter(), group_by() |
+| Visualisation | base R, dplyr |
 
 
 ## Results Summary
 
-| Targeting Method | ROI |
+| Segment | CLV Before Loyalty | CLV After Loyalty | Change |
+|---|---|---|---|
+| Foodie | £162.65 | £195.12 | +£32.46 |
+| Non-Foodie | £26.94 | £25.16 | -£1.78 |
+
+| Acquisition Method | CAC |
 |---|---|
-| Blanket mailing (baseline) | -21.9% |
-| RFM quintile targeting | +39.8% |
-| K-means cluster targeting | +22.2% |
-| Decision tree targeting | +67.8% |
-| Random forest targeting | +49.4% |
+| Blanket mailing | £30 |
+| Targeted mailing | £24 |
+| SEM | £2 |
 
-The decision tree achieved the highest ROI by directly learning 
-response behaviour from training data, outperforming unsupervised 
-approaches that cluster on RFM patterns without reference to the 
-outcome variable.
-
+The loyalty programme significantly increases CLV for the foodie 
+segment (+£32.46) by raising retention from 85% to 90%, more than 
+compensating for the cost of free drinks. The non-foodie segment 
+sees a marginal CLV decrease due to lower baseline frequency.
 
 ## Key Finding
 
-Among all models tested, the supervised decision tree produced the 
-strongest ROI (+67.8%) by identifying customers whose predicted 
-subscription probability exceeded the break-even threshold of 21.46%. 
-This demonstrates that outcome-aware supervised models consistently 
-outperform behaviour-based unsupervised segmentation for targeted 
-marketing applications.
-
+SEM is the most cost-efficient acquisition channel (CAC = £2), and 
+foodies deliver over 6x the CLV of non-foodies (£162 vs £27). The 
+loyalty programme is financially justified when targeted at foodies, 
+as the retention uplift generates a net CLV gain of £32.46 per 
+customer over 24 months — more than offsetting the cost of free drinks.
 
 
 ## Academic Context
